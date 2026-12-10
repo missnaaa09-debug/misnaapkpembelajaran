@@ -1,2 +1,0 @@
-# misnaapkpembelajaran
-aplikasi pembelajaran tk
